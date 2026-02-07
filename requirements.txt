@@ -1,0 +1,8 @@
+streamlit
+tushare
+pandas
+plotly
+snownlp
+scikit-learn
+akshare
+openai
